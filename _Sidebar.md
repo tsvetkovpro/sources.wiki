@@ -1,2 +1,0 @@
-- Example
-  - [**Examples-link**](/name/repo_name/wiki/)
