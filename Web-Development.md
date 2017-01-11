@@ -1,11 +1,4 @@
 # Css
 ## Tutorials
 * [CSS Animations and Transitions](http://rachelnabors.com/css-animations-course/)
-
-
-
-
-
-* Web Development
-* Web Development
-* Web Development
+* [CSS Animations and Transitions - video](http://courses.rachelnabors.com/courses/web-animation-essentials-css-animations-and-transitions/lectures/263837)
