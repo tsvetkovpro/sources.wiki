@@ -15,6 +15,10 @@
 * [A short experiment on making peer to peer game with webrtc and impactjs](https://github.com/gutnikov/webrtc-shooter)
 * [A Standard Library for Microservices](https://github.com/poly/stdlib)
 
+## Resources
+
+* [15 Chrome Extensions That Simplify Web Development](http://www.developerdrive.com/2016/12/15-chrome-extensions-that-simplify-web-development/)
+
 
 ***
 
