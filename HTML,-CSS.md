@@ -3,8 +3,12 @@
 * [Web-design wallpaper](https://cloud.githubusercontent.com/assets/2004857/21464655/954c49e6-c9a5-11e6-94e1-59623076dee0.png)
 
 
+***
+
 
 # Css
+
+
 ## Tutorials
 * [CSS Animations and Transitions](http://rachelnabors.com/css-animations-course/)
 * [CSS Animations and Transitions - video](http://courses.rachelnabors.com/courses/web-animation-essentials-css-animations-and-transitions/lectures/263837)
