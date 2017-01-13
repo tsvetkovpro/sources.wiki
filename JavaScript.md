@@ -17,6 +17,7 @@
 
 ## Resources
 
+* [Send email from Javascript](http://www.smtpjs.com/)
 * [Useful Regex Patterns](https://projects.lukehaas.me/regexhub/)
 * [15 Chrome Extensions That Simplify Web Development](http://www.developerdrive.com/2016/12/15-chrome-extensions-that-simplify-web-development/)
 
