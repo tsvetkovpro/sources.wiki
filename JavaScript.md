@@ -5,10 +5,11 @@
 
 * [WebRTC: create peer to peer game](https://habrahabr.ru/company/badoo/blog/315812/)
 * [Explaining JavaScript Closure & Scope Chain with Examples](https://community.risingstack.com/explaining-javascript-closure-scope-chain-examples/)
-* [Functional JavaScript toolkit](https://blog.hellojs.org/functional-javascript-toolkit-part-1-7470f8d5e3bc#.mo33ooce4)
 * [You Don't Need](https://github.com/you-dont-need)
 * [An Overview of Client-Side Storage](https://bitsofco.de/an-overview-of-client-side-storage/)
 * ! [Clean Code concepts adapted for JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
+* [Functional JavaScript toolkit](https://blog.hellojs.org/functional-javascript-toolkit-part-1-7470f8d5e3bc#.mo33ooce4)
+* [Design Patterns - The Adapter Pattern](http://dealwithjs.io/design-patterns-the-adapter-pattern-in-javascript/)
 
 
 ## Library
