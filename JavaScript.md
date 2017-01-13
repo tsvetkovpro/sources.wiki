@@ -14,6 +14,7 @@
 ## Library
 
 * [A short experiment on making peer to peer game with webrtc and impactjs](https://github.com/gutnikov/webrtc-shooter)
+* [Simple WebRTC video/voice and data channels](https://github.com/feross/simple-peer)
 * [A Standard Library for Microservices](https://github.com/poly/stdlib)
 
 
