@@ -1,4 +1,4 @@
-# JavaScript
+# Js
 
 ## Tutorials
 
