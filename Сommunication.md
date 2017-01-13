@@ -1,3 +1,10 @@
+# Resources
+
+* [Ru Frontend WhiteList - a list of useful and interesting articles copyright, translations, reports and resources for interface developers](https://github.com/melnik909/frontend-whitelist)
+
+***
+
+
 # Chats
 
 ## Telegram chats
