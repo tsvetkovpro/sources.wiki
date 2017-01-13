@@ -61,6 +61,7 @@
 
 ## Resources
 
+* [The Admin Interface Framework](https://github.com/ForestAdmin/lumber)
 * [Static sites with free, automatic SSL for custom domains](https://static.land/)
 * [Containerize your development workflow](https://github.com/TechnologyAdvice/DevLab)
 * [Reactive Offline-first Database with Sync, Schema, Mongo-Query](https://github.com/pubkey/rxdb)
