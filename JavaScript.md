@@ -1,5 +1,6 @@
 # Js
 
+
 ## Tutorials
 
 * [WebRTC: create peer to peer game](https://habrahabr.ru/company/badoo/blog/315812/)
@@ -14,6 +15,7 @@
 
 * [A short experiment on making peer to peer game with webrtc and impactjs](https://github.com/gutnikov/webrtc-shooter)
 * [A Standard Library for Microservices](https://github.com/poly/stdlib)
+
 
 ## Resources
 
@@ -30,13 +32,29 @@
 * [Simple Progressive Web App Built with React Js](https://github.com/BosNaufal/react-simple-pwa)
 * [LED Matrix Simulator](https://github.com/sallar/led-matrix-simulator)
 
+
 ***
 
 
 # NodeJS
 
+## Tutorials
 
-## 
-* []()
+* [Node.js on Google App Engine goes beta ](https://cloudplatform.googleblog.com/2016/03/Node.js-on-Google-App-Engine-goes-beta.html)
+* [Node.js debugging with Chrome DevTools (in parallel with browser JavaScript)](https://blog.hospodarets.com/nodejs-debugging-in-chrome-devtools)
+* [Debugging Node.js in Production](http://techblog.netflix.com/2015/12/debugging-nodejs-in-production.html)
+* [Simple Guide to Finding a JavaScript Memory Leak in Node.js](https://www.alexkras.com/simple-guide-to-finding-a-javascript-memory-leak-in-node-js/)
+* [Best Free Node.js Tutorials & Resources For Beginners](http://www.vandelaydesign.com/best-free-nodejs-tutorials/)
+
+## Resources
+
+* [Static sites with free, automatic SSL for custom domains](https://static.land/)
+* [Containerize your development workflow](https://github.com/TechnologyAdvice/DevLab)
+* [Reactive Offline-first Database with Sync, Schema, Mongo-Query](https://github.com/pubkey/rxdb)
+* [Build Node.js backends with Webpack](https://github.com/palmerhq/backpack)
+
+
+## Courses
+* [Node and MongoDB Foundation](https://node.university/p/node-npm-and-mongodb-foundation)
 
 
