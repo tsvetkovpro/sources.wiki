@@ -4,8 +4,10 @@
 * [CSS Animations and Transitions - video](http://courses.rachelnabors.com/courses/web-animation-essentials-css-animations-and-transitions/lectures/263837)
 
 ## Resources
-* [Helps you to test web fonts on any web site on the fly](http://typewonder.com/)
+### Fonts
 * [Russian fonts - TTF + WOFF +EOT](http://fonts4web.ru/)
+* [Helps you to test web fonts on any web site on the fly](http://typewonder.com/)
+
 
 
 ## Frameworks
