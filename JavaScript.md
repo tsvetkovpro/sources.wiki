@@ -26,6 +26,8 @@
 * [Useful Regex Patterns](https://projects.lukehaas.me/regexhub/)
 * [15 Chrome Extensions That Simplify Web Development](http://www.developerdrive.com/2016/12/15-chrome-extensions-that-simplify-web-development/)
 * [Structured text tools](https://github.com/dbohdan/structured-text-tools)
+* [Tips and tricks in using Webpack](https://github.com/rstacruz/webpack-tricks)
+* [A useful app for GitHub Notifications](https://github.com/harksys/HawkEye)
 
 
 ## Examples
@@ -39,6 +41,7 @@
 
 ## React
 
+* [Find your perfect React starter project](http://andrewhfarmer.com/starter-project/)
 * [A starter kit giving you the minimum requirements](https://github.com/ctrlplusb/react-universally)
 * [React flamechart component (based on Chrome DevTools)](https://github.com/bluejamesbond/FlameChart.js)
 
