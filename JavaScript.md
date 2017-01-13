@@ -37,6 +37,12 @@
 * [LED Matrix Simulator](https://github.com/sallar/led-matrix-simulator)
 
 
+## React
+
+* [A starter kit giving you the minimum requirements](https://github.com/ctrlplusb/react-universally)
+* [React flamechart component (based on Chrome DevTools)](https://github.com/bluejamesbond/FlameChart.js)
+
+
 ***
 
 
