@@ -7,7 +7,7 @@
 * [Functional JavaScript toolkit](https://blog.hellojs.org/functional-javascript-toolkit-part-1-7470f8d5e3bc#.mo33ooce4)
 * [You Don't Need](https://github.com/you-dont-need)
 * [An Overview of Client-Side Storage](https://bitsofco.de/an-overview-of-client-side-storage/)
-* ![Clean Code concepts adapted for JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
+* ! [Clean Code concepts adapted for JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
 
 
 ## Library
