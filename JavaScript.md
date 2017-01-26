@@ -3,14 +3,21 @@
 
 ## Tutorials
 
-* [WebRTC: create peer to peer game](https://habrahabr.ru/company/badoo/blog/315812/)
-* [Asynchronous javascript code with different paradigms](https://github.com/nin-jin/async-js)
+* [Frontend-stuff](https://github.com/moklick/frontend-stuff)
 * [You Don't Need](https://github.com/you-dont-need)
-* [An Overview of Client-Side Storage](https://bitsofco.de/an-overview-of-client-side-storage/)
 * ! [Clean Code concepts adapted for JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
+
+---
+
+* [WebRTC: create peer to peer game](https://habrahabr.ru/company/badoo/blog/315812/)
+
+---
+
+* [Design Patterns - The Adapter Pattern](http://dealwithjs.io/design-patterns-the-adapter-pattern-in-javascript/)
+* [An Overview of Client-Side Storage](https://bitsofco.de/an-overview-of-client-side-storage/)
 * [Writing efficient JavaScript](https://medium.com/@xilefmai/efficient-javascript-14a11651d563#.r05xhmy85)
 * [Functional JavaScript toolkit](https://blog.hellojs.org/functional-javascript-toolkit-part-1-7470f8d5e3bc#.mo33ooce4)
-* [Design Patterns - The Adapter Pattern](http://dealwithjs.io/design-patterns-the-adapter-pattern-in-javascript/)
+* [Asynchronous javascript code with different paradigms](https://github.com/nin-jin/async-js)
 * [Explaining JavaScript Closure & Scope Chain with Examples](https://community.risingstack.com/explaining-javascript-closure-scope-chain-examples/)
 
 
