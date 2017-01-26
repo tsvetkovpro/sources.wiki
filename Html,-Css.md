@@ -1,5 +1,13 @@
 # Html
 
+## Examples
+
+* [Photo galleries](https://github.com/tsvetkovpro/photo-galleries)
+* [Icons](https://github.com/tsvetkovpro/icons)
+* [Information visualization](https://github.com/tsvetkovpro/visualization)
+
+## Resources
+
 * [Web-design wallpaper](https://cloud.githubusercontent.com/assets/2004857/21464655/954c49e6-c9a5-11e6-94e1-59623076dee0.png)
 
 
