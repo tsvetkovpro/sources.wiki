@@ -21,6 +21,11 @@
 * [Asynchronous javascript code with different paradigms](https://github.com/nin-jin/async-js)
 * [Explaining JavaScript Closure & Scope Chain with Examples](https://community.risingstack.com/explaining-javascript-closure-scope-chain-examples/)
 
+---
+
+* [Recipies](https://github.com/tsvetkovpro/jsrecipes)
+* [Mathematics](https://habrahabr.ru/post/312880/#s2_1)
+
 
 ## Libraries
 
@@ -83,6 +88,11 @@
 * [Debugging Node.js in Production](http://techblog.netflix.com/2015/12/debugging-nodejs-in-production.html)
 * [Simple Guide to Finding a JavaScript Memory Leak in Node.js](https://www.alexkras.com/simple-guide-to-finding-a-javascript-memory-leak-in-node-js/)
 * [Best Free Node.js Tutorials & Resources For Beginners](http://www.vandelaydesign.com/best-free-nodejs-tutorials/)
+
+---
+
+* [Awesome Node.js](https://github.com/sindresorhus/awesome-nodejs)
+* [Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin)
 
 ## Examples
 
