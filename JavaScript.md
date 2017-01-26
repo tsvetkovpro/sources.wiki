@@ -3,9 +3,7 @@
 
 ## Tutorials
 
-* [Frontend-stuff](https://github.com/moklick/frontend-stuff)
 * [You Don't Need](https://github.com/you-dont-need)
-* [Frontend dev resources](https://github.com/dmytroyarmak/frontend-dev-resources)
 * ! [Clean Code concepts adapted for JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
 
 ---
