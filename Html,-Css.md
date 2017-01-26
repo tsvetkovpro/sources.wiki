@@ -20,7 +20,9 @@
 
 * [CSS Animations and Transitions](http://rachelnabors.com/css-animations-course/)
 * [CSS Animations and Transitions - video](http://courses.rachelnabors.com/courses/web-animation-essentials-css-animations-and-transitions/lectures/263837)
+
 ---
+
 * [A free visual guide to CSS](http://cssreference.io/)
 * [Bootstrap 4: Regular Grid VS Flexbox Grid](http://demo.tutorialzine.com/2016/11/boostrap-4-regular-vs-flex-grid/?1-basic-grid)
 
