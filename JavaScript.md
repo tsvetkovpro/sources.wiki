@@ -82,6 +82,16 @@
 * [Simple Guide to Finding a JavaScript Memory Leak in Node.js](https://www.alexkras.com/simple-guide-to-finding-a-javascript-memory-leak-in-node-js/)
 * [Best Free Node.js Tutorials & Resources For Beginners](http://www.vandelaydesign.com/best-free-nodejs-tutorials/)
 
+## Examples
+
+**Rest API**
+
+* [Pure JavaScript REST API client](https://github.com/tsvetkovpro/rest-api)
+* [Simple pure JavaScript REST API client](https://github.com/Amareis/another-rest-client)
+* [JavaScript/JSON objects to REST API in seconds.](https://github.com/soygul/js-api)
+* [Sample project for jsgrid with ExpressJS REST service](https://github.com/tabalinas/jsgrid-express)
+* [A set of Node Tasklist APIs which explores some databases and web frameworks](https://github.com/caio-ribeiro-pereira/node-api-examples)
+
 ## Resources
 
 * [The Admin Interface Framework](https://github.com/ForestAdmin/lumber)
