@@ -57,6 +57,10 @@
 * [LED Matrix Simulator](https://github.com/sallar/led-matrix-simulator)
 * [Beautiful programming](http://beautifulprogramming.com)
 
+---
+
+* [Meteor app examples](https://www.meteor.com/showcase)
+
 
 ## React
 
