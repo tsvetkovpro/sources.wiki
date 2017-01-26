@@ -41,8 +41,8 @@
 * [A useful app for GitHub Notifications](https://github.com/harksys/HawkEye)
 
 ---
-
-- [Vanilla js repo](http://www.vanillalist.com/)
+* [Frontend-stuff](https://github.com/moklick/frontend-stuff)
+* [Vanilla js repo](http://www.vanillalist.com/)
 
 
 ## Examples
