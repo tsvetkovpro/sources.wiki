@@ -12,6 +12,25 @@
 * [The Russian-speaking community Slack-developers](https://rusdevs.herokuapp.com/)
 * [Community for freelancers and remote workers from around the world](https://join.nomadlist.com/)
 
+## Searching work
+
+* [AngelList](https://angel.co/jobs)
+* [Authentic](https://authenticjobs.com/)
+* [Stack Overflow](https://stackoverflow.com/jobs?allowsremote=True)
+* [Front-end developer jobs](http://frontenddeveloperjob.com/)
+* [GitHub Jobs](https://jobs.github.com/)
+* [Find & Hire Talented Freelancers](http://www.guru.com/)
+* [Work from anywhere](https://jobmote.com/)
+* [Work remotely from anywhere](https://jobspresso.co/)
+* [Landing jobs](https://landing.jobs/offers/?page=1&s=featured&s_l=0&s_h=100)
+* [Find Remote Companies and Jobs](https://remotebase.io/)
+* [Remote OK](https://remoteok.io/)
+* [Aggregate remote jobs](https://www.remotelyawesomejobs.com/)
+* [We Work Remotely](https://weworkremotely.com/)
+* [All tech jobs mapped out](https://whoishiring.io/)
+* [Working Nomads](http://www.workingnomads.co/jobs)
+* [Work Remotely](https://workremotely.io/)
+
 ***
 
 
