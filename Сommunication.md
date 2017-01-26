@@ -1,6 +1,23 @@
 # Resources
 
-* [Ru Frontend WhiteList - a list of useful resources for interface developers](https://github.com/melnik909/frontend-whitelist)
+
+## Developer community
+
+* [Курируемы список сильных фронтенд разработчиков](https://github.com/talgautb/frontenders)
+
+* [Manually curated collection of resources for frontend web developers - https://frontend.directory](https://github.com/dypsilon/frontend-dev-bookmarks)
+
+* [Slack-сообщество для разработчиков на PHP](https://phpchat.co/)
+
+* [Сообщество разработчиков чат-ботов для Slack](http://dev4slack.xoxco.com/)
+
+* [Виртуальная, дополненная и смешанная реальности](https://notiontheory.typeform.com/to/QzZmAD)
+
+* [Одно из крупнейших Slack-сообщество для разработчиков на языке Go](https://gophersinvite.herokuapp.com/)
+
+* [Русскоязычное Slack-сообщество для разработчиков](https://rusdevs.herokuapp.com/)
+
+* [Сообщество для фрилансеров и удаленных работников со всего мира](https://join.nomadlist.com/)
 
 ***
 
