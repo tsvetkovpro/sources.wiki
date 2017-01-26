@@ -4,16 +4,13 @@
 ## Developer community
 
 * [Curated list of strong frontend development](https://github.com/talgautb/frontenders)
-* [Manually curated collection of resources for frontend web developers - https://frontend.directory](https://github.com/dypsilon/frontend-dev-bookmarks)
+* [Resources for frontend web developers - frontend.directory](https://github.com/dypsilon/frontend-dev-bookmarks)
 * [Slack-community for a PHP Developer](https://phpchat.co/)
 * [Community developers chat bots for Slack](http://dev4slack.xoxco.com/)
 * [Virtual, augmented and mixed reality](https://notiontheory.typeform.com/to/QzZmAD)
-
-* [Одно из крупнейших Slack-сообщество для разработчиков на языке Go](https://gophersinvite.herokuapp.com/)
-
-* [Русскоязычное Slack-сообщество для разработчиков](https://rusdevs.herokuapp.com/)
-
-* [Сообщество для фрилансеров и удаленных работников со всего мира](https://join.nomadlist.com/)
+* [Slack-community developer in the language of Go](https://gophersinvite.herokuapp.com/)
+* [The Russian-speaking community Slack-developers](https://rusdevs.herokuapp.com/)
+* [Community for freelancers and remote workers from around the world](https://join.nomadlist.com/)
 
 ***
 
