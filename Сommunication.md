@@ -3,15 +3,11 @@
 
 ## Developer community
 
-* [Курируемы список сильных фронтенд разработчиков](https://github.com/talgautb/frontenders)
-
+* [Curated list of strong frontend development](https://github.com/talgautb/frontenders)
 * [Manually curated collection of resources for frontend web developers - https://frontend.directory](https://github.com/dypsilon/frontend-dev-bookmarks)
-
-* [Slack-сообщество для разработчиков на PHP](https://phpchat.co/)
-
-* [Сообщество разработчиков чат-ботов для Slack](http://dev4slack.xoxco.com/)
-
-* [Виртуальная, дополненная и смешанная реальности](https://notiontheory.typeform.com/to/QzZmAD)
+* [Slack-community for a PHP Developer](https://phpchat.co/)
+* [Community developers chat bots for Slack](http://dev4slack.xoxco.com/)
+* [Virtual, augmented and mixed reality](https://notiontheory.typeform.com/to/QzZmAD)
 
 * [Одно из крупнейших Slack-сообщество для разработчиков на языке Go](https://gophersinvite.herokuapp.com/)
 
