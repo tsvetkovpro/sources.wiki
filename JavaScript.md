@@ -4,20 +4,23 @@
 ## Tutorials
 
 * [WebRTC: create peer to peer game](https://habrahabr.ru/company/badoo/blog/315812/)
-* [Explaining JavaScript Closure & Scope Chain with Examples](https://community.risingstack.com/explaining-javascript-closure-scope-chain-examples/)
+* [Asynchronous javascript code with different paradigms](https://github.com/nin-jin/async-js)
 * [You Don't Need](https://github.com/you-dont-need)
 * [An Overview of Client-Side Storage](https://bitsofco.de/an-overview-of-client-side-storage/)
 * ! [Clean Code concepts adapted for JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
 * [Writing efficient JavaScript](https://medium.com/@xilefmai/efficient-javascript-14a11651d563#.r05xhmy85)
 * [Functional JavaScript toolkit](https://blog.hellojs.org/functional-javascript-toolkit-part-1-7470f8d5e3bc#.mo33ooce4)
 * [Design Patterns - The Adapter Pattern](http://dealwithjs.io/design-patterns-the-adapter-pattern-in-javascript/)
+* [Explaining JavaScript Closure & Scope Chain with Examples](https://community.risingstack.com/explaining-javascript-closure-scope-chain-examples/)
 
 
-## Library
+## Libraries
 
 * [A short experiment on making peer to peer game with webrtc and impactjs](https://github.com/gutnikov/webrtc-shooter)
 * [Simple WebRTC video/voice and data channels](https://github.com/feross/simple-peer)
 * [A Standard Library for Microservices](https://github.com/poly/stdlib)
+---
+* [Atrament.js - маленькая библиотека для рисования руками на холсте (html->canvas)](http://fiala.uk/atrament.js/demo/)
 
 
 ## Resources
@@ -28,6 +31,8 @@
 * [Structured text tools](https://github.com/dbohdan/structured-text-tools)
 * [Tips and tricks in using Webpack](https://github.com/rstacruz/webpack-tricks)
 * [A useful app for GitHub Notifications](https://github.com/harksys/HawkEye)
+---
+- [Vanilla js repo](http://www.vanillalist.com/)
 
 
 ## Examples
