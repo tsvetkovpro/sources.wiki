@@ -33,7 +33,9 @@
 * [Structured text tools](https://github.com/dbohdan/structured-text-tools)
 * [Tips and tricks in using Webpack](https://github.com/rstacruz/webpack-tricks)
 * [A useful app for GitHub Notifications](https://github.com/harksys/HawkEye)
+
 ---
+
 - [Vanilla js repo](http://www.vanillalist.com/)
 
 
@@ -76,6 +78,7 @@
 
 
 ## Courses
+
 * [Node and MongoDB Foundation](https://node.university/p/node-npm-and-mongodb-foundation)
 
 
