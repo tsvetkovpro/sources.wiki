@@ -11,7 +11,6 @@
 
 * [Frontend whitelist](https://github.com/andrew--r/frontend-whitelist)
 * [Useful resources for front end developers](https://github.com/dmytroyarmak/frontend-dev-resources)
-* [Frontend WhiteList](./frontend/links/whitelist.md)
 
 ---
 
