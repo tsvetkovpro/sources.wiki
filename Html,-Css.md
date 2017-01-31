@@ -2,8 +2,8 @@
 
 ## Examples
 
-* [Photo galleries](https://github.com/tsvetkovpro/photo-galleries)
 * [Icons](https://github.com/tsvetkovpro/icons)
+* [Photo galleries](https://github.com/tsvetkovpro/photo-galleries)
 * [Information visualization](https://github.com/tsvetkovpro/visualization)
 
 ## Resources
@@ -27,8 +27,8 @@
 
 ---
 
-* [Bootstrap 4: Regular Grid VS Flexbox Grid](http://demo.tutorialzine.com/2016/11/boostrap-4-regular-vs-flex-grid/?1-basic-grid)
 * [Flex cheatsheet](http://yoksel.github.io/flex-cheatsheet/#display)
+* [Bootstrap 4: Regular Grid VS Flexbox Grid](http://demo.tutorialzine.com/2016/11/boostrap-4-regular-vs-flex-grid/?1-basic-grid)
 
 ---
 
@@ -37,8 +37,8 @@
 ### Fonts
 
 * [Russian fonts - TTF + WOFF +EOT](http://fonts4web.ru/)
-* [Helps you to test web fonts on any web site on the fly](http://typewonder.com/)
 * [When text meets data visualisation](http://figs-lab.com/en/datalegreya)
+* [Helps you to test web fonts on any web site on the fly](http://typewonder.com/)
 
 
 ## Frameworks
