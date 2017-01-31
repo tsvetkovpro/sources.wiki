@@ -38,7 +38,10 @@
 ## Resources
 
 * [Send email from Javascript](http://www.smtpjs.com/)
+---
 * [Useful Regex Patterns](https://projects.lukehaas.me/regexhub/)
+* [Natural Regex](https://github.com/mbasso/natural-regex)
+---
 * [15 Chrome Extensions That Simplify Web Development](http://www.developerdrive.com/2016/12/15-chrome-extensions-that-simplify-web-development/)
 * [Structured text tools](https://github.com/dbohdan/structured-text-tools)
 * [Tips and tricks in using Webpack](https://github.com/rstacruz/webpack-tricks)
