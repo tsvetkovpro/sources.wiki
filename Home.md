@@ -9,7 +9,7 @@
 
 #### Education
 
-* [Selfcare.tech](http://selfcare/)
+* [Selfcare.tech](http://Selfcare.tech/)
 * [Frontend whitelist](https://github.com/andrew--r/frontend-whitelist)
 * [Useful resources for front end developers](https://github.com/dmytroyarmak/frontend-dev-resources)
 
