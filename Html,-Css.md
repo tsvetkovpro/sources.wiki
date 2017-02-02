@@ -8,7 +8,8 @@
 
 ## Resources
 
-* [Web-design wallpaper](https://cloud.githubusercontent.com/assets/2004857/21464655/954c49e6-c9a5-11e6-94e1-59623076dee0.png)
+* [HTML cheatsheet](https://cloud.githubusercontent.com/assets/2004857/22538364/b6b448ba-e933-11e6-9886-f69f354003c7.png)
+* [HTML / Canvas cheatsheet](https://cloud.githubusercontent.com/assets/2004857/22538308/3c9e4652-e933-11e6-9e27-103832e6ff65.jpg)
 
 
 ***
