@@ -9,14 +9,24 @@
 
 ---
 
-* [Design Patterns - The Adapter Pattern](http://dealwithjs.io/design-patterns-the-adapter-pattern-in-javascript/)
 * [Data structure](https://github.com/tsvetkovpro/data-structures)
-- [Solid principles](https://github.com/tsvetkovpro/solid)
-* [An Overview of Client-Side Storage](https://bitsofco.de/an-overview-of-client-side-storage/)
+* [Curated collection of data structures for the JavaScript](https://github.com/Yomguithereal/mnemonist)
+
+---
+
+* [Design Patterns - The Adapter Pattern](http://dealwithjs.io/design-patterns-the-adapter-pattern-in-javascript/)
+
+---
+
+* [Solid principles](https://github.com/tsvetkovpro/solid)
 * [Writing efficient JavaScript](https://medium.com/@xilefmai/efficient-javascript-14a11651d563#.r05xhmy85)
+
+---
+
 * [Functional JavaScript toolkit](https://blog.hellojs.org/functional-javascript-toolkit-part-1-7470f8d5e3bc#.mo33ooce4)
 * [Asynchronous javascript code with different paradigms](https://github.com/nin-jin/async-js)
 * [Explaining JavaScript Closure & Scope Chain with Examples](https://community.risingstack.com/explaining-javascript-closure-scope-chain-examples/)
+* [An Overview of Client-Side Storage](https://bitsofco.de/an-overview-of-client-side-storage/)
 
 ---
 
