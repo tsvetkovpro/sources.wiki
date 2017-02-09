@@ -18,6 +18,7 @@
 * [YouTube channels for frontend developers](https://github.com/andrew--r/channels)
 * [List of Computer Science courses with video lectures](https://github.com/Developer-Y/cs-video-courses)
 
+***
 
 #### Fullstack
 
@@ -39,4 +40,30 @@
 * Work with a modern version control system for your code
 * Work with the command line
 * Ask good questions on Stack Overflow
+
+
+***
+
+#### What learn
+
+**js**
+
+* this, call, apply, bind.
+* **prototype**, рассказ что это и как работает.
+* **событийность.** Принцип использования и принцип работы событий в jQ и GCT, способ
+* их эмуляции в js
+* способы оптимизации работы с ДОМом. Список самых дорогих операций
+* использование промизов на js
+* **манипуляции с DOM** - поиск, добавление, изменение, удаление классов и узлов (в
+любой либе).
+
+**nodejs**
+
+* модульная система - как работают module.exports и require
+* gulp - самые основные моменты
+* основные утилы ноды (fs, path etc)
+* express - как использовать app.use, отдача статики по разным путям,
+* middleware (подключаемые и свои)  
+* node 4 ES6 - arrow функции, const
+* npm - установка пакетов, что делают -D, --save-exact, структура зависимостей в npm 3
 
