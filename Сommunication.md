@@ -63,6 +63,6 @@
 
 # My telegram chats
 
-* []()
+* [Нетворкинг. Анкеты присылать сюда: @eduardstrelnikov](https://web.telegram.org/#/im?p=@networking_chanel)
 * []()
 
