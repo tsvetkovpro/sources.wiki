@@ -64,5 +64,5 @@
 # My telegram chats
 
 * [Нетворкинг. Анкеты присылать сюда: @eduardstrelnikov](https://web.telegram.org/#/im?p=@networking_chanel)
-* []()
+* [Рассказываю о том, почему вы способны на бОльшее, и как это бОльшее получить](https://web.telegram.org/#/im?p=@usway)
 
